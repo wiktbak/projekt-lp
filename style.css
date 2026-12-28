@@ -294,6 +294,11 @@ section[id] {
   margin-bottom: 0.4rem;
 }
 
+.program-list .topics {
+  font-size: 0.95rem;
+  margin: 0 0 0.6rem;
+}
+
 .program-list .es {
   font-family: var(--font-phrase);
   font-style: italic;
